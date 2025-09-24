@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sokoban Mini</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrapper">
+    <h1>Sokoban Mini</h1>
+    <div class="controls">
+      <button id="resetBtn" aria-label="Reset level">Reset</button>
+      <span id="status" role="status" aria-live="polite"></span>
+    </div>
+    <div id="grid" class="grid" aria-label="Sokoban board" role="application"></div>
+    <p class="hint">Use Arrow keys or WASD to move. Push the box onto the goal ⭐.</p>
+  </main>
+  <script src="main.js" defer></script>
+</body>
+</html>
